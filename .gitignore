@@ -1,0 +1,12 @@
+# Build files
+build/
+
+# Generated simulation data
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
